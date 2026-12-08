@@ -4,4 +4,4 @@
 
 [前往作者官网下载原版喵呜导图](https://maoshengwei2025-eng.github.io/MeowMind/#download)
 
-**[下载 Windows 贴图版](https://github.com/lunkaida123-png/MeowMind-Image-Edition/releases/latest)**
+**[直接下载 Windows 贴图版 v3.2.5.0（EXE）](https://github.com/lunkaida123-png/MeowMind-Image-Edition/releases/download/v3.2.5.0-image.1/MeowMind-3.2.5.0-Image-Edition.exe)**
